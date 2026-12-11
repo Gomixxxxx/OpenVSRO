@@ -7151,7 +7151,6 @@ void CGInterface::InitializeGameWindows()
         }
         m_bEventGatesCreated = 1;
     }
-    g_GlobalDataManager.RequestActionGuide1();
     g_GlobalDataManager.RequestActionGuide4();
     if ( !g_charDependentData.HasTrainingCamp() && g_pLocalPlayer->m_byLevel < BEGINNER_GUIDE_MAX_LEVEL )
         g_pCGInterface->ShowBeginnerGuideIcon();
